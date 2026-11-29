@@ -1,0 +1,21 @@
+# Build e artefatos .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+
+# Saídas de publicação e instalador (distribuídos via GitHub Releases)
+artifacts/
+publish/
+dist/
+
+# Bancos locais, configurações do usuário e logs
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+.env

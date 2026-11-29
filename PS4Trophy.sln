@@ -1,0 +1,49 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PS4Trophy.Core", "src\PS4Trophy.Core\PS4Trophy.Core.csproj", "{A1111111-1111-1111-1111-111111111101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PS4Trophy.Data", "src\PS4Trophy.Data\PS4Trophy.Data.csproj", "{A1111111-1111-1111-1111-111111111102}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PS4Trophy.Web", "src\PS4Trophy.Web\PS4Trophy.Web.csproj", "{A1111111-1111-1111-1111-111111111103}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PS4Trophy.App", "src\PS4Trophy.App\PS4Trophy.App.csproj", "{A1111111-1111-1111-1111-111111111104}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PS4Trophy.Core.Tests", "tests\PS4Trophy.Core.Tests\PS4Trophy.Core.Tests.csproj", "{A1111111-1111-1111-1111-111111111105}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PS4TrophyMount.Core", "..\PS4-Mount\src\PS4TrophyMount.Core\PS4TrophyMount.Core.csproj", "{A1111111-1111-1111-1111-111111111106}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1111111-1111-1111-1111-111111111101}.Debug|x86.ActiveCfg = Debug|x86
+		{A1111111-1111-1111-1111-111111111101}.Debug|x86.Build.0 = Debug|x86
+		{A1111111-1111-1111-1111-111111111101}.Release|x86.ActiveCfg = Release|x86
+		{A1111111-1111-1111-1111-111111111101}.Release|x86.Build.0 = Release|x86
+		{A1111111-1111-1111-1111-111111111102}.Debug|x86.ActiveCfg = Debug|x86
+		{A1111111-1111-1111-1111-111111111102}.Debug|x86.Build.0 = Debug|x86
+		{A1111111-1111-1111-1111-111111111102}.Release|x86.ActiveCfg = Release|x86
+		{A1111111-1111-1111-1111-111111111102}.Release|x86.Build.0 = Release|x86
+		{A1111111-1111-1111-1111-111111111103}.Debug|x86.ActiveCfg = Debug|x86
+		{A1111111-1111-1111-1111-111111111103}.Debug|x86.Build.0 = Debug|x86
+		{A1111111-1111-1111-1111-111111111103}.Release|x86.ActiveCfg = Release|x86
+		{A1111111-1111-1111-1111-111111111103}.Release|x86.Build.0 = Release|x86
+		{A1111111-1111-1111-1111-111111111104}.Debug|x86.ActiveCfg = Debug|x86
+		{A1111111-1111-1111-1111-111111111104}.Debug|x86.Build.0 = Debug|x86
+		{A1111111-1111-1111-1111-111111111104}.Release|x86.ActiveCfg = Release|x86
+		{A1111111-1111-1111-1111-111111111104}.Release|x86.Build.0 = Release|x86
+		{A1111111-1111-1111-1111-111111111105}.Debug|x86.ActiveCfg = Debug|x86
+		{A1111111-1111-1111-1111-111111111105}.Debug|x86.Build.0 = Debug|x86
+		{A1111111-1111-1111-1111-111111111105}.Release|x86.ActiveCfg = Release|x86
+		{A1111111-1111-1111-1111-111111111105}.Release|x86.Build.0 = Release|x86
+		{A1111111-1111-1111-1111-111111111106}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{A1111111-1111-1111-1111-111111111106}.Debug|x86.Build.0 = Debug|Any CPU
+		{A1111111-1111-1111-1111-111111111106}.Release|x86.ActiveCfg = Release|Any CPU
+		{A1111111-1111-1111-1111-111111111106}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

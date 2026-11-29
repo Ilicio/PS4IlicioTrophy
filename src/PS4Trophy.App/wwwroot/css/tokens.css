@@ -1,0 +1,64 @@
+:root {
+  /* Superfícies Dark Pro (grafite neutro) */
+  --bg: #1e1e1e;
+  --side: #262627;
+  --panel: #232324;
+  --raised: #2c2c2e;
+  --hover: #343436;
+  --sel: #48484a;
+  --soft: #2a2a2c;
+  --input-bg: #1c1c1e;
+  --toolbar-bg: #2a2a2b;
+  --divider-dark: #111111;
+
+  /* Bordas */
+  --line: #3a3a3c;
+  --line-strong: #4a4a4d;
+
+  /* Tipografia */
+  --text: #e8e8ea;
+  --muted: #9a9aa0;
+  --faint: #6c6c72;
+
+  /* Acentos e Semântica */
+  --accent: #0a84ff;
+  --accent-hover: #2a93ff;
+  --accent-soft: rgba(10, 132, 255, .18);
+  --link: #64aaff;
+  --ok: #30d158;
+  --warn: #ff9f0a;
+  --bad: #ff453a;
+  --danger-btn: #c62d24;
+  --danger-border: #d9382f;
+  --danger-hover: #dc3a30;
+
+  /* Assinatura Holográfica Focal */
+  --holo: linear-gradient(110deg, #a855f7 10%, #3b82f6 40%, #06b6d4 65%, #a855f7 100%);
+
+  /* Geometria */
+  --radius: 6px;
+  --shadow: 0 1px 0 rgba(0, 0, 0, .35);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 13px/1.45 -apple-system, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+.hidden { display: none !important; }
+::selection { background: var(--accent-soft); }
+
+* { scrollbar-color: #4a4a4d transparent; scrollbar-width: thin; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #48484a; border-radius: 5px; border: 2px solid var(--bg); }
+::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }

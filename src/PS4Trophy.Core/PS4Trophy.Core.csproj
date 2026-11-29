@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>PS4Trophy.Core</RootNamespace>
+    <AssemblyName>PS4Trophy.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentFTP" Version="53.0.2" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PS4-Mount\src\PS4TrophyMount.Core\PS4TrophyMount.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="aMounterOfTrophies">
+      <HintPath>..\..\..\PS4-Mount\aMounterOfTrophies.exe</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>PS4Trophy.App</RootNamespace>
+    <AssemblyName>PS4Trophy</AssemblyName>
+    <Product>PS4 Ilicio Trophy</Product>
+    <AssemblyTitle>PS4 Ilicio Trophy</AssemblyTitle>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>..\..\imagens\icone.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PS4Trophy.Core\PS4Trophy.Core.csproj" />
+    <ProjectReference Include="..\PS4Trophy.Data\PS4Trophy.Data.csproj" />
+    <ProjectReference Include="..\PS4Trophy.Web\PS4Trophy.Web.csproj" />
+    <ProjectReference Include="..\..\..\PS4-Mount\src\PS4TrophyMount.Core\PS4TrophyMount.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="aMounterOfTrophies">
+      <HintPath>..\..\..\PS4-Mount\aMounterOfTrophies.exe</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="wwwroot\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <Content Include="..\..\imagens\icone.ico" Condition="Exists('..\..\imagens\icone.ico')">
+      <Link>icone.ico</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\tools\unlocker.exe" Condition="Exists('..\..\tools\unlocker.exe')">
+      <Link>tools\unlocker.exe</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>
